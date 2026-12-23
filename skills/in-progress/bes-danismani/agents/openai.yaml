@@ -1,0 +1,3 @@
+interface:
+  display_name: "BES Danışmanı"
+  short_description: "BES fonlarını izler, sade Türkçe rapor verir"
