@@ -31,6 +31,7 @@ Yıllık geçmiş: [references/getiri-gecmisi.csv](./references/getiri-gecmisi.c
 - Yalnızca köklü ve büyük kurumlar: Garanti BBVA, Anadolu Hayat (İş Bankası), AgeSA (Akbank), Allianz, Türkiye Hayat ve Emeklilik (Vakıf, Ziraat, Halk). Geçmişi kısa veya küçük kurumların fonunu önerme.
 - Kurucuya değil, fonu yöneten portföy şirketine de bak. Büyük bir kurumun fonunu küçük bir portföy şirketi yönetebilir. Yönetici hakkında güncel SPK kararı var mı kontrol et, kanıt yoksa ima etme.
 - 3 yıldan kısa geçmişi olan fonu önerme.
+- Bir fonun adını önermeden önce portföyünde ödenmeyen borç (temerrüt) bildirimi var mı ara. 2026'da özel sektör temerrütleri belirgin arttı, yüksek getiri bu riski gizleyebilir.
 - BEFAS'tan alınamayanlar: başka şirketin para piyasası, katkı, başlangıç, grup fonları ve adında "yabancı" geçen fonlar. Para piyasası yalnızca katılımcının kendi şirketinden alınır.
 
 ## Değerlendirme
@@ -41,7 +42,8 @@ Yıllık geçmiş: [references/getiri-gecmisi.csv](./references/getiri-gecmisi.c
 
 | Fon türü | Yükselişi destekleyen | Zayıflatan |
 |---|---|---|
-| Para piyasası (GEL), özel sektör borçlanma | Politika faizi enflasyonun üzerinde | Hızlı faiz indirimi, negatif reel faiz |
+| Para piyasası (GEL) | Politika faizi enflasyonun üzerinde | Hızlı faiz indirimi, negatif reel faiz |
+| Özel sektör borçlanma | Politika faizi enflasyonun üzerinde, temerrütlerin azalması | Şirketlerin ödeme yapamaması (temerrüt), fondan para çıkışı |
 | Borçlanma araçları (GEK) | Faizlerin düşmeye başlaması | Tahvil faizinin yükselmesi |
 | Hisse (GEH, GHH, GEA) | Faiz indirimi, yabancı girişi, düşük değerleme | Yüksek reel faiz, siyasi risk |
 | Altın (GHA, EMY) | Fed indirimi, zayıf dolar, jeopolitik risk, TL kaybı | Fed artırımı, güçlü dolar |
@@ -56,6 +58,8 @@ Yıllık geçmiş: [references/getiri-gecmisi.csv](./references/getiri-gecmisi.c
 "X yıl sonra ne olur" sorusunda bugünün alım gücüyle hesapla ve en az üç senaryo ver: enflasyonun altında, enflasyon kadar, enflasyonun üzerinde. Ödemenin enflasyon kadar artırıldığı ve hiç artırılmadığı durumu ayır. Devlet katkısının hak ediş oranını (3 yıl %15, 6 yıl %35, 10 yıl %60, emeklilik %100) belirt.
 
 ## Rapor
+
+Her rapor tek satırlık **Karar** ile başlar: "Değişiklik yok" ya da "Şundan çık, şuna gir, şu oranda". Yılda 12 değişiklik hakkı vardır, küçük dalgalanmada değişiklik önerme.
 
 **Haftalık (en fazla 10 satır):** ne değişti, kullanıcının fonuna etkisi, bir şey yapması gerekiyor mu. Önemli değişiklik yoksa tek cümleyle söyle.
 
